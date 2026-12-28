@@ -13,6 +13,7 @@ test("AGENT_SUITES contains all Deda Skills suites with unique IDs and original 
     "architecture-diagram-engine",
     "excalidraw-diagram-generator",
     "agent-profile-builder",
+    "consolidar-projetos",
   ];
 
   for (const id of expectedNewIds) {
@@ -36,6 +37,7 @@ test("New Deda Skills suites avoid external plugin/runtime lock-in paths", () =>
       "architecture-diagram-engine",
       "excalidraw-diagram-generator",
       "agent-profile-builder",
+      "consolidar-projetos",
     ].includes(s.id)
   );
   for (const suite of newSuites) {

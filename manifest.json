@@ -169,6 +169,17 @@
       "package": "packages/agent-profile-builder.skill",
       "execution_mode": "plan-first",
       "tags": ["agent-profile", "rbac", "ollama", "qwen3.5", "mcp", "memory-isolation", "security"]
+    },
+    {
+      "id": "consolidar-projetos",
+      "name": "Consolidar Projetos",
+      "category": "devops",
+      "description": "Consolidar uma aplicação ou uma coleção de projetos em uma base ativa por produto. Usar para recuperar código disperso ou não copiado, cruzar estudos e testes do mesmo dia, resolver duplicatas, clones, branches e worktrees, integrar na main, criar repositórios privados faltantes, sincronizar o GitHub, reduzir contêineres e imagens Docker e eliminar builds duplicados no host.",
+      "path": "skills/consolidar-projetos",
+      "entrypoint": "SKILL.md",
+      "package": "packages/consolidar-projetos.skill",
+      "execution_mode": "plan-first",
+      "tags": ["git", "worktrees", "github", "docker", "consolidation", "devops", "inventory"]
     }
   ]
 }

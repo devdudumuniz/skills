@@ -1,0 +1,15 @@
+interface:
+  display_name: Consolidar projetos
+  short_description: Unifica worktrees, sincroniza o GitHub e enxuga o Docker
+  default_prompt: Use $consolidar-projetos para integrar as pendências da pasta atual,
+    sincronizar o GitHub e manter um contêiner por serviço em DEV com evidências e
+    recuperação verificadas.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: false
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

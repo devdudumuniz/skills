@@ -39,6 +39,7 @@ Abaixo estão **algumas das skills oficiais disponíveis** na versão atual:
 │   ├── excalidraw-diagram-generator/# Gerador interativo de diagramas arquiteturais via prompt no Excalidraw
 │   ├── architecture-diagram-engine/ # Diagramas técnicos Draw.io/mxGraph (C4, ER, UML) validados
 │   ├── agent-profile-builder/       # Kit técnico de perfil de agente (identidade, RBAC deny-by-default, memória e validador)
+│   ├── consolidar-projetos/         # Consolidação de worktrees, branches, GitHub e Docker DEV
 │   ├── status-portal/               # Skill geradora de portal de status executivo
 │   ├── status-portal-registro/      # Registro auditável de progresso e timeline
 │   └── status-portal-publicar/      # Sanitização e publicação para visão cliente

@@ -1342,4 +1342,82 @@ description: Arquiteta e valida um agente especializado com identidade, modelo, 
       },
     ],
   },
+  {
+    id: "consolidar-projetos",
+    name: "Consolidar Projetos",
+    category: "devops",
+    description:
+      "Consolidar uma aplicação ou uma coleção de projetos em uma base ativa por produto. Usar para recuperar código disperso ou não copiado, cruzar estudos e testes do mesmo dia, resolver duplicatas, clones, branches e worktrees, integrar na main, criar repositórios privados faltantes, sincronizar o GitHub, reduzir contêineres e imagens Docker e eliminar builds duplicados no host.",
+    path: "skills/consolidar-projetos",
+    entrypoint: "SKILL.md",
+    package: "packages/consolidar-projetos.skill",
+    execution_mode: "plan-first",
+    tags: ["git", "worktrees", "github", "docker", "consolidation", "devops", "inventory"],
+    isOfficial: true,
+    author: "Deda Skills",
+    version: "1.0.0",
+    supportedRuntimes: ["claude", "codex", "manus", "antigravity", "hermes", "opencode", "cursor", "local"],
+    updatedAt: "25 de dez. de 2026",
+    usageCount: "não aferido",
+    installed: false,
+    coverTheme: {
+      bg: "linear-gradient(155deg, #2a241f 0%, #1e1a17 60%, #161311 100%)",
+      accent: "#D97757",
+      icon: "git-merge",
+      subtitle: "Git, GitHub & Docker • Xilogravura",
+      imageUrl: "/assets/cordel/devops.jpg",
+    },
+    promptSuggestions: [
+      "Use $consolidar-projetos para integrar as pendências da pasta atual, sincronizar o GitHub e manter um contêiner por serviço em DEV com evidências e recuperação verificadas.",
+      "Use $consolidar-projetos em modo somente leitura para inventariar worktrees, branches sem checkout, stashes e cópias sem Git desta coleção de projetos.",
+      "Use $consolidar-projetos para reconciliar um estudo ou migração anterior, identificar arquivos não copiados e validar a matriz origem→destino.",
+    ],
+    sampleTestPrompt:
+      "Use $consolidar-projetos para integrar as pendências da pasta atual, sincronizar o GitHub e manter um contêiner por serviço em DEV com evidências e recuperação verificadas.",
+    markdown: `---
+name: consolidar-projetos
+description: "Consolidar uma aplicação ou uma coleção de projetos em uma base ativa por produto. Usar para recuperar código disperso ou não copiado, cruzar estudos e testes do mesmo dia, resolver duplicatas, clones, branches e worktrees, integrar na main, criar repositórios privados faltantes, sincronizar o GitHub, reduzir contêineres e imagens Docker e eliminar builds duplicados no host."
+---
+
+# Consolidar projetos`,
+    files: [
+      {
+        name: "consolidar-projetos",
+        path: "skills/consolidar-projetos",
+        isDir: true,
+        children: [
+          {
+            name: "SKILL.md",
+            path: "skills/consolidar-projetos/SKILL.md",
+            type: "markdown",
+            content: `# Consolidar Projetos\n\nFluxo em 6 etapas: inventariar -> reconciliar -> proteger e integrar -> validar e sincronizar -> homologar e limpar -> encerrar com nova leitura independente.`,
+          },
+          {
+            name: "inventario.md",
+            path: "skills/consolidar-projetos/references/inventario.md",
+            type: "markdown",
+            content: `# Coleta Local e Classificação\n\nRegras de limites de acesso, matriz completa de cada origem e reconstrução de estudos/migrações.`,
+          },
+          {
+            name: "execucao.md",
+            path: "skills/consolidar-projetos/references/execucao.md",
+            type: "markdown",
+            content: `# Execução, Integração e Docker\n\nPonto de recuperação seguro, integração na base única, governança Docker/disco, fechamento e reversão.`,
+          },
+          {
+            name: "openai.yaml",
+            path: "skills/consolidar-projetos/agents/openai.yaml",
+            type: "yaml",
+            content: `interface:\n  display_name: Consolidar projetos\n  short_description: Unifica worktrees, sincroniza o GitHub e enxuga o Docker`,
+          },
+          {
+            name: "icon.svg",
+            path: "skills/consolidar-projetos/assets/icon.svg",
+            type: "code",
+            content: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"></svg>`,
+          },
+        ],
+      },
+    ],
+  },
 ];

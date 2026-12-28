@@ -36,4 +36,6 @@ def package_all():
     print(f"\n✔ {count} skills empacotadas com sucesso em {PACKAGES_DIR}!")
 
 if __name__ == "__main__":
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     package_all()

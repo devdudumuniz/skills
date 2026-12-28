@@ -1176,6 +1176,106 @@ export const AGENT_SUITES: AgentSkillSuite[] = [
       },
     ],
   },
+  {
+    id: "consolidar-projetos",
+    name: "Consolidar Projetos",
+    author: "Deda Skills",
+    version: "1.0.0",
+    updatedAt: "25 de dez. de 2026",
+    usageCount: "não aferido",
+    category: "devops",
+    tagline: "Unifica worktrees, branches, cópias dispersas, GitHub e contêineres Docker DEV com recuperação verificada",
+    description:
+      "Consolida uma aplicação ou uma coleção de projetos em uma base ativa por produto. Recupera código disperso ou não copiado, cruza estudos e testes do mesmo dia, resolve duplicatas, clones, branches e worktrees, integra na main, cria repositórios privados faltantes quando autorizado, sincroniza o GitHub, reduz contêineres e imagens Docker e elimina builds duplicados no host.",
+    installed: false,
+    isFavorite: false,
+    imageUrl: "/assets/cordel/devops.jpg",
+    cordelArt: "/assets/cordel/devops.jpg",
+    coverTheme: {
+      bg: "#1E1A17",
+      accent: "#D97757",
+      icon: "git-merge",
+      subtitle: "Xilogravura • Git, GitHub & Docker",
+      logo: "CP",
+      imageUrl: "/assets/cordel/devops.jpg",
+      cordelArt: "/assets/cordel/devops.jpg",
+    },
+    prompts: [
+      "Use $consolidar-projetos para integrar as pendências da pasta atual, sincronizar o GitHub e manter um contêiner por serviço em DEV com evidências e recuperação verificadas.",
+      "Use $consolidar-projetos em modo somente leitura para inventariar worktrees, branches sem checkout, stashes e cópias sem Git desta coleção de projetos.",
+      "Use $consolidar-projetos para reconciliar um estudo ou migração anterior, identificar arquivos não copiados e validar a matriz origem→destino.",
+    ],
+    skills: [
+      {
+        id: "inventario-e-reconciliacao",
+        name: "Inventário & Reconciliação de Origens",
+        description: "Mapeia worktrees, branches sem checkout, cópias sem Git, stashes, origens recuperadas e arquivos ignorados úteis, montando matriz antes→depois com hashes SHA-256 e datas.",
+        icon: "search",
+        markdownPath: "skills/consolidar-projetos/references/inventario.md",
+        procedure: [
+          "Enumerar raízes autorizadas, manifestos, backups e falhas sem executar código recuperado",
+          "Conferir worktrees, status, ignorados, refs, stashes e hashes SHA-256 em cópias sem Git",
+          "Reconciliar conta, organização e refs ao vivo do GitHub via git ls-remote --symref",
+        ],
+      },
+      {
+        id: "protecao-e-integracao-git",
+        name: "Proteção & Integração na Base Única",
+        description: "Garante ponto de recuperação verificado, assume escritor único por produto e integra deltas na branch principal sem force push, reset destrutivo ou perda de histórico.",
+        icon: "git-merge",
+        markdownPath: "skills/consolidar-projetos/SKILL.md",
+        procedure: [
+          "Validar bundle/recuperação em destino privado isolado antes de qualquer mutação",
+          "Integrar mudanças compatíveis por merge/cherry-pick controlado ou diff por arquivo",
+          "Revisar segredos, licenças, testes e build em contêiner antes de commit e push",
+        ],
+      },
+      {
+        id: "homologacao-docker-e-limpeza",
+        name: "Homologação Docker & Limpeza Reversível",
+        description: "Padroniza um projeto Compose DEV com uma instância por serviço lógico, reaproveita artefatos por digest e retira resíduos delimitados sem remover volumes ou bancos.",
+        icon: "box",
+        markdownPath: "skills/consolidar-projetos/references/execucao.md",
+        procedure: [
+          "Separar serviços DEV, produção, réplicas intencionais e jobs concluídos antes de agir",
+          "Conferir cadeia SHA/árvore → digest → contêiner servido e validar fluxo real",
+          "Retirar apenas excedentes comprovados e autorizados com segunda leitura independente",
+        ],
+      },
+    ],
+    files: [
+      {
+        name: "SKILL.md",
+        path: "skills/consolidar-projetos/SKILL.md",
+        type: "markdown",
+        content: `# Consolidar Projetos\n\nProcedimento para consolidar uma aplicação ou coleção de projetos em uma base ativa por produto, com inventário completo, recuperação verificada, integração na main, sincronização com GitHub, enxugamento de Docker DEV e evidências em segunda leitura.`,
+      },
+      {
+        name: "inventario.md",
+        path: "skills/consolidar-projetos/references/inventario.md",
+        type: "markdown",
+        content: `# Coleta Local e Classificação\n\nCobre limites de acesso, matriz completa de cada origem (Git e sem Git), reconstrução de estudos/migrações e verificação de dispositivos de câmera autorizados.`,
+      },
+      {
+        name: "execucao.md",
+        path: "skills/consolidar-projetos/references/execucao.md",
+        type: "markdown",
+        content: `# Execução, Integração e Docker\n\nDetalha ponto de recuperação seguro, integração em série na base única, governança Docker/disco, fechamento reversível e plano de retorno.`,
+      },
+      {
+        name: "openai.yaml",
+        path: "skills/consolidar-projetos/agents/openai.yaml",
+        type: "yaml",
+        content: `interface:\n  display_name: Consolidar projetos\n  short_description: Unifica worktrees, sincroniza o GitHub e enxuga o Docker\n  icon_small: assets/icon.svg\n  icon_large: assets/icon.svg\npolicy:\n  allow_implicit_invocation: false`,
+      },
+      {
+        name: "icon.svg",
+        path: "skills/consolidar-projetos/assets/icon.svg",
+        type: "code",
+        content: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><!-- ícone oficial da skill --></svg>`,
+      },
+    ],
+  },
 ];
 
 // Helper to convert an AgentSkillSuite to an individual AgentSkill for compatibility
